@@ -61,3 +61,11 @@
 #*.PDF   diff=astextplain
 #*.rtf   diff=astextplain
 #*.RTF   diff=astextplain
+
+###############################################################################
+# Hazır temalar (AdminLTE ve Start Bootstrap) dil istatistiğine katılmaz.
+# Panelin iki sayfası da temanın örnek sayfalarından uyarlandı.
+###############################################################################
+MVC/wwwroot/** linguist-vendored
+MVC/Areas/Dashboard/Views/Shared/_Layout.cshtml linguist-vendored
+MVC/Areas/Dashboard/Views/Dashboard/Index.cshtml linguist-vendored
